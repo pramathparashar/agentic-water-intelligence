@@ -45,6 +45,3 @@ agentic-water-intelligence/
 └── README.md            # This file
 ```
 
-## Licence
-
-This project is provided for educational and portfolio purposes under the MIT licence.
